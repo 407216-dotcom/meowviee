@@ -1,0 +1,79 @@
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background-color: #14131a;
+
+    border-bottom: 1px solid #302d3a;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+
+    color: #ffffff;
+
+}
+
+
+.logo span {
+
+    color: #a78bfa;
+}
+
+
+/*--nav--*/
+
+.navbar nav {
+
+    display: flex;
+    gap: 30px;
+
+}
+
+
+
+.navbar nav a {
+
+    text-decoration: none;
+
+    color: #aaa6b5;
+
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    transition: 0.3s;
+}
+
+
+
+.navbar nav a:hover {
+    
+    color: #a78bfa;
+}
+
+
+.theme-btn {
+
+    background-color: #1b1b23;
+    color: white;
+
+    border: 1px solid #302d3a;
+    border-radius: 20px;
+
+    padding: 10px 16px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
