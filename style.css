@@ -77,3 +77,97 @@
 
     cursor: pointer;
 }
+
+
+.hero {
+
+    min-height: 480px;
+
+    padding: 75px 10%;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap:50px;
+
+
+    background: 
+    radial-gradient(ellipse at 75% 40%, #39265d 0%, transparent 45%),
+    linear-gradient(120deg, #17131f, #101014);
+}
+
+
+.hero-content {
+
+    max-width: 57px;
+
+}
+
+
+
+.hero-label {
+
+    color: #a78bfa;
+
+    font-size:11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 14px;
+
+}
+
+
+
+.hero h1 {
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 68px;
+    line-height: 1.08;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+
+.hero h1 span {
+
+    color: #a78bfa;
+}
+
+
+.hero-description {
+
+    color: #aaa6b5;
+
+    line-height: 1.8;
+
+    max-width: 468px;
+
+    font-size: 15px;
+}
+
+
+.hero-buttons {
+
+    display:flex;
+    flex-wrap: wrap;
+
+    gap: 14px;
+    margin-top: 30px;
+}
+
+
+.primary-btn,
+.secondary-btn {
+
+    display: inline-block;
+
+    border: none;
+    border
+}
