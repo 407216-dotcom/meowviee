@@ -97,24 +97,6 @@ body {
 }
 
 
-.theme-btn {
-
-    background-color: var(--pink-dark);
-    color: var(--brown);
-
-    border: 1px solid var(--border);
-    border-radius: 10px;
-
-    padding: 10px 16px;
-
-    font-family: 'Chewy', cursive;
-    font-weight: 400;
-
-    font-size: 13px;
-    cursor: pointer;
-}
-
-
 .hero {
     min-height: 480px;
     padding: 75px 10%;
@@ -294,28 +276,6 @@ body {
 
 
 
-.secondary-btn {
-    background: var(--white);
-
-    color: var(--brown);
-    border: 1px solid var(--border);
-
-    font-family: 'Chewy', cursive;
-    font-weight: 200;
-    font-size: 19px;
-}
-
-
-
-.secondary-btn:hover {
-
-    border-color: var(--pink);
-    color: var(--pink-dark);
-}
-
-
-
-
 .trending {
     padding: 65px 10%;
 
@@ -382,11 +342,10 @@ body {
 .movie-container {
 
     display:flex;
-    flex-direction: row;
+    flex-wrap: wrap;
 
     gap:25px;
 
-    width:100%;
 }
 
 
@@ -399,8 +358,8 @@ body {
 
     overflow: hidden;
 
-    flex:1;
-    min-width: 0;
+    flex:1 1 230px;
+    max-width: 260px;
 
     transition: 0.0s ease;
 
@@ -415,8 +374,8 @@ body {
 
 
 .movie-card img {
-    width:100%;
-    height: 210px;
+    width: 100%;
+    height: 350px;
 
     object-fit: cover;
 
