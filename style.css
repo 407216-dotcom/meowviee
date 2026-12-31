@@ -501,6 +501,9 @@ body {
     border-radius: 15px;
 
     text-align:center;
+    text-decoration: none;
+    
+    display: block;
 
     cursor:pointer;
 }
@@ -663,6 +666,32 @@ body {
     border-radius: 8px;
 
     cursor: pointer;
-    
+
     font-family: 'Chewy', cursive;
+}
+
+
+.genre-movies {
+    padding: 65px 10%;
+
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+
+.genre-movies:nth-of-type(even) {
+
+    background-color: var(--pink-light);
+}
+
+
+.genre-movies .movie-container {
+
+    flex-wrap: wrap;
+
+}
+
+
+.genre-movies .movie-card {
+    flex: 1 1 250px;
 }
