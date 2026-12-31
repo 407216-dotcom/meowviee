@@ -23,7 +23,7 @@ MEOWVIE TIME is a fun movie discovery website where you can explore movies, brow
 
 ## Screenshot 
 
-
+![MEOWVIE TIME](preview.png)
 
 
 ## Project Structure
