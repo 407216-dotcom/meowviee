@@ -1,8 +1,6 @@
 # MEOWVIE TIME
 
-**choose ur next fav movies from this websitee**
-
-Meowvie Time is a fun interactive website where you can explore movies, browse 3 different genres, check ratings, and save your favourite movies to your watchlist so that you can watch them later.
+In this interactive website, you can choose your fav movies by browsing through the three different genres provided, you can also see the trending section in which it will provide you with the people's most fav. A rating is also provided beneath the movie titles and an add to watchist button, add it to your list so that you don't miss on some good ones.
 
 ## Features
 
@@ -25,28 +23,6 @@ Meowvie Time is a fun interactive website where you can explore movies, browse 3
 
 ![MEOWVIE TIME](preview.png)
 
-
-## Project Structure
-
-```text
-MEOWVIE-TIME/
-│
-├── index.html
-├── action.html
-├── romance.html
-├── horror.html
-│
-├── style.css
-├── script.js
-│
-└── images/
-    ├── avatar.png
-    ├── budapest.png
-    ├── castle.png
-    ├── pi.png
-    ├── rings.png
-    └── walter.png
-```
 
 ## How to Run
 
