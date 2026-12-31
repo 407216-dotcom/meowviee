@@ -1,8 +1,8 @@
 # MEOWVIE TIME
 
-**Your next fav movie night will be choosen from here**
+**choose ur next fav movies from this websitee**
 
-MEOWVIE TIME is a fun movie discovery website where you can explore movies, browse 3 different genres, check ratings, and save your favourite movies to your personal watchlist.
+Meowvie Time is a fun interactive website where you can explore movies, browse 3 different genres, check ratings, and save your favourite movies to your watchlist so that you can watch them later.
 
 ## Features
 
