@@ -461,3 +461,111 @@ body {
 
     color: var(--pink-dark);
 }
+
+
+.browse {
+
+    padding: 65px 10%;
+
+    background-color: var(--pink-dark);
+    color: var(--text);
+}
+
+
+.genre-container {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+
+.genre-card {
+
+    flex: 0 0 1000px;
+
+    width: 1000px;
+    max-width: 1000px;
+
+    padding: 25px 10px;
+    
+    background-color: var(--cream);
+
+    border:1px solid var(--border);
+    border-radius: 15px;
+
+    text-align:center;
+
+    cursor:pointer;
+}
+
+
+
+
+.genre-card:hover {
+
+    background-color: white;
+
+    border-color: var(--pink);
+}
+
+
+
+
+.genre-card h3 {
+
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 22px;
+
+    color: var(--brown);
+}
+
+
+
+.watchlist {
+
+    padding: 65px 10%;
+
+    background-color: var(--cream);
+    color:  var(--text);
+}
+
+
+
+.watchlist-empty {
+
+    text-align: center;
+
+    padding: 55px 20px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+
+
+.watchlist-empty h3 {
+
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 25px;
+
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+
+
+.watchlist-empty p {
+    font-family: 'Sniglet', cursive;
+    font-size: 15px;
+
+    color: var(--muted);
+}
