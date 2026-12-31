@@ -1,1 +1,59 @@
-# mweoviee
+# MEOWVIE TIME
+
+**Your next fav movie night will be choosen from here**
+
+MEOWVIE TIME is a fun movie discovery website where you can explore movies, browse 3 different genres, check ratings, and save your favourite movies to your personal watchlist.
+
+## Features
+
+- A welcoming homepage with an image slider.
+- Explore popular movies with their ratings and genres.
+- Discover movies based on your mood.
+- Three Different genres: Action, Romance, Horror for people with diff tastes.
+- Add your favourite movies and keep them saved in one place.
+- Cat themed design, mreow:3 .
+
+## Built With
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+- TMDB image links for movie posters
+
+## Screenshot 
+
+
+
+
+## Project Structure
+
+```text
+MEOWVIE-TIME/
+│
+├── index.html
+├── action.html
+├── romance.html
+├── horror.html
+│
+├── style.css
+├── script.js
+│
+└── images/
+    ├── avatar.png
+    ├── budapest.png
+    ├── castle.png
+    ├── pi.png
+    ├── rings.png
+    └── walter.png
+```
+
+## How to Run
+
+Jus click this url for the public website link and it will take you to the website itself 
+
+## About the Project
+
+MEOWVIE TIME was created as I had to browse through the WORST movies while eating or when planning a movie night and having no fun movie to watch together. So I made this cat themed website t make it a lil goofy too and added my top niche and fav movies.
+**Thank youuu**
+Hope you like my website and the idea
