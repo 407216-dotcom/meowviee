@@ -55,7 +55,7 @@ Jus click this url for the public website link and it will take you to the websi
 
 ## Ai Usage
 
-NO AI WAS USED STRCITLY NO AI. ONLY AI THAT WAS USED WAS FOR DEBUGGING, This is a very small website so not much debugging was needed. So umm yeh very small amount of AI was used graphics was imported from google ad one was made by me.
+NO AI WAS USED STRCITLY NO AI. ONLY AI THAT WAS USED WAS FOR DEBUGGING, This is a very small website so not much debugging was needed. So umm yeh very small amount of AI was used. Graphics were imported from google and one was made by me.
 
 ## About the Project
 
