@@ -52,6 +52,11 @@ MEOWVIE-TIME/
 
 Jus click this url for the public website link and it will take you to the website itself: https://407216-dotcom.github.io/meowviee/
 
+
+## Ai Usage
+
+NO AI WAS USED STRCITLY NO AI. ONLY AI THAT WAS USED WAS FOR DEBUGGING, This is a very small website so not much debugging was needed. So umm yeh very small amount of AI was used graphics was imported from google ad one was made by me.
+
 ## About the Project
 
 MEOWVIE TIME was created as I had to browse through the WORST movies while eating or when planning a movie night and having no fun movie to watch together. So I made this cat themed website t make it a lil goofy too and added my top niche and fav movies.
