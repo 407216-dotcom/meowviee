@@ -50,7 +50,7 @@ MEOWVIE-TIME/
 
 ## How to Run
 
-Jus click this url for the public website link and it will take you to the website itself 
+Jus click this url for the public website link and it will take you to the website itself: https://407216-dotcom.github.io/meowviee/
 
 ## About the Project
 
